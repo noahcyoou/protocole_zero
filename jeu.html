@@ -1,0 +1,436 @@
+<!doctype html>
+<html data-theme="night" lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./logo2.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>page-jeu</title>
+    <script type="module" crossorigin src="./assets/main-CfgjTr6u.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/main-0Ee8Ns3H.css">
+  </head>
+  <body>
+    <header>
+      <div class="navbar bg-base-100 shadow-sm">
+        <div class="navbar-start">
+          <img class="w-10 md:w-15" src="./assets/logo2-DoKg1Osm.png" alt="" />
+        </div>
+
+        <ul class="menu menu-sm md:menu-md menu-horizontal flex-nowrap px-1">
+          <li><a href="./index.html">Accueil</a></li>
+          <li><a href="./jeu.html" class="menu-active">Jeu</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+        </ul>
+
+        <div class="navbar-end gap-3">
+         <label class="btn btn-square p-6 swap" aria-label="Couper ou activer le son">
+  <input type="checkbox" class="mute-toggle" />
+
+  <!-- Avec volume -->
+  <svg
+    class="swap-off h-8 w-8 md:h-10 md:w-10"
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  >
+    <path
+      d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"
+    />
+    <path d="M16 9a5 5 0 0 1 0 6" />
+    <path d="M19.364 18.364a9 9 0 0 0 0-12.728" />
+  </svg>
+
+  <!-- Sans volume -->
+  <svg
+    class="swap-on h-8 w-8 md:h-10 md:w-10"
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  >
+    <path
+      d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"
+    />
+    <line x1="22" x2="16" y1="9" y2="15" />
+    <line x1="16" x2="22" y1="9" y2="15" />
+  </svg>
+</label>
+          <!-- theme-controller -->
+          <button class="btn btn-square p-6">
+            <label class="swap swap-rotate">
+              <!-- this hidden checkbox controls the state -->
+              <input type="checkbox" class="theme-controller" value="light" />
+
+              <!-- sun icon -->
+              <svg
+                class="swap-off h-8 w-8 md:h-10 md:w-10 fill-current"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M5.64,17l-.71.71a1,1,0,0,0,0,1.41,1,1,0,0,0,1.41,0l.71-.71A1,1,0,0,0,5.64,17ZM5,12a1,1,0,0,0-1-1H3a1,1,0,0,0,0,2H4A1,1,0,0,0,5,12Zm7-7a1,1,0,0,0,1-1V3a1,1,0,0,0-2,0V4A1,1,0,0,0,12,5ZM5.64,7.05a1,1,0,0,0,.7.29,1,1,0,0,0,.71-.29,1,1,0,0,0,0-1.41l-.71-.71A1,1,0,0,0,4.93,6.34Zm12,.29a1,1,0,0,0,.7-.29l.71-.71a1,1,0,1,0-1.41-1.41L17,5.64a1,1,0,0,0,0,1.41A1,1,0,0,0,17.66,7.34ZM21,11H20a1,1,0,0,0,0,2h1a1,1,0,0,0,0-2Zm-9,8a1,1,0,0,0-1,1v1a1,1,0,0,0,2,0V20A1,1,0,0,0,12,19ZM18.36,17A1,1,0,0,0,17,18.36l.71.71a1,1,0,0,0,1.41,0,1,1,0,0,0,0-1.41ZM12,6.5A5.5,5.5,0,1,0,17.5,12,5.51,5.51,0,0,0,12,6.5Zm0,9A3.5,3.5,0,1,1,15.5,12,3.5,3.5,0,0,1,12,15.5Z"
+                />
+              </svg>
+
+              <!-- moon icon -->
+              <svg
+                class="swap-on h-8 w-8 md:h-10 md:w-10 fill-current"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M21.64,13a1,1,0,0,0-1.05-.14,8.05,8.05,0,0,1-3.37.73A8.15,8.15,0,0,1,9.08,5.49a8.59,8.59,0,0,1,.25-2A1,1,0,0,0,8,2.36,10.14,10.14,0,1,0,22,14.05,1,1,0,0,0,21.64,13Zm-9.5,6.69A8.14,8.14,0,0,1,7.08,5.22v.27A10.15,10.15,0,0,0,17.22,15.63a9.79,9.79,0,0,0,2.1-.22A8.11,8.11,0,0,1,12.14,19.73Z"
+                />
+              </svg>
+            </label>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- trame sonore -->
+  <audio id="musique" src="./assets/trame_sonore-BwyVJsNt.mp3" loop></audio>
+  <audio id="effet-sonore" src="./assets/effet_sonore-C3jYGyMd.mp3"></audio>
+      <!-- hero jeu -->
+      <section class="hero min-h-screen bg-base-200">
+        <div
+          class="hero-content flex-col items-start w-full max-w-none px-4 md:px-16"
+        >
+          <h1 class="text-5xl md:text-7xl font-bold">Protocole Zéro</h1>
+          <p class="max-w-xl py-4">
+            Une station scientifique envahie, une seule porte de sortie.
+          </p>
+          <div class="flex flex-wrap gap-3">
+            <a
+              href="https://itjustnoah.itch.io/protocole-zro"
+              class="btn btn-primary"
+            >
+              Jouer sur itch.io
+              <div class="icon-play"></div>
+            </a>
+
+            <a
+              href="https://github.com/noahcyoou/Projet-Final"
+              class="btn btn-ghost"
+              >Codes sources sur GitHub</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- Section card -->
+      <section class="py-16 px-4 md:px-16">
+        <!-- Explication parcours du joueur -->
+        <div class="mb-8">
+          <h2 class="text-2xl md:text-4xl font-bold">Le parcours du joueur</h2>
+          <p class="max-w-xl opacity-70 mt-2">
+            Trois étapes pour réussir le jeu :
+          </p>
+        </div>
+
+        <div class="grid lg:grid-cols-[16rem_1fr] gap-8">
+          <!-- touches supplémentaires: progression -->
+          <aside class="hidden lg:block">
+            <div class="sticky top-24 mx-auto h-[70vh] w-fit">
+              <!-- svg inline (not an <img>) so GSAP can reach the <path> -->
+              <svg
+                class="h-full w-auto overflow-visible"
+                viewBox="0 0 40 400"
+                aria-hidden="true"
+              >
+                <!-- rail (static) -->
+                <path
+                  d="M20 20 V380"
+                  class="text-base-300"
+                  stroke="currentColor"
+                  stroke-width="8"
+                  stroke-linecap="round"
+                  fill="none"
+                />
+                <!-- trace: drawn by DrawSVG and followed by MotionPath -->
+                <path
+                  id="trace-progres"
+                  d="M20 20 V380"
+                  class="text-primary"
+                  stroke="currentColor"
+                  stroke-width="8"
+                  stroke-linecap="round"
+                  fill="none"
+                  style="visibility: hidden"
+                />
+
+                <!-- fusée: inside the same svg -->
+                <g id="fusee" class="text-primary">
+                  <g transform="scale(1.5)" fill="currentColor">
+                    <!-- placeholder: replace with the path(s) of your allsvgicons rocket -->
+                    <path
+                      id="corps-fusee"
+                      d="M12 2c3 2.5 4.5 6 4.5 9.5V16l2 2.5V21l-3-1.5h-7L6 21v-2.5l2-2.5v-4.5C8 8 9 4.5 12 2Zm0 6a1.75 1.75 0 1 0 0 3.5A1.75 1.75 0 0 0 12 8Z"
+                    />
+
+                    <!-- flamme (shape A) -->
+                    <path
+                      id="flamme"
+                      d="M10 21 L12 25 L14 21 Z"
+                      class="text-warning"
+                    />
+
+                    <!-- flamme (shape B): in defs, MorphSVG only needs its code -->
+                    <defs>
+                      <path
+                        id="flamme-grande"
+                        d="M9.5 21 L12 29 L14.5 21 Z"
+                        style="visibility: hidden"
+                      />
+                    </defs>
+                  </g>
+                </g>
+              </svg>
+            </div>
+          </aside>
+
+       <!-- cards -->
+<div id="cartes" class="flex flex-col gap-6">
+  <!-- niv1 -->
+  <div
+    class="card md:card-side bg-base-100 shadow-2xl rounded-3xl border-2 border-solid border-primary"
+  >
+    <figure class="md:w-2/5">
+      <img
+        class="h-full w-full object-cover"
+        src="./assets/niv1-BO8cusrG.webp"
+        alt="niv 1"
+      />
+    </figure>
+    <div class="card-body p-4 sm:p-6 lg:p-8">
+      <h2 class="card-title font-bold text-2xl sm:text-3xl lg:text-4xl">
+        Niveau 1
+      </h2>
+      <p class="text-sm sm:text-base lg:text-lg">
+        Un Niveau de type top view/2.5D ou ton obejctif sera de passer
+        a traver la foule d'ennemis pour retrouver les différentes
+        clées.
+      </p>
+      <div class="card-actions justify-end"></div>
+    </div>
+  </div>
+
+  <!-- niv2 -->
+  <div
+    class="card md:card-side bg-base-100 shadow-2xl rounded-3xl border-2 border-solid border-primary"
+  >
+    <div class="card-body p-4 sm:p-6 lg:p-8">
+      <h2 class="card-title font-bold text-2xl sm:text-3xl lg:text-4xl">
+        Niveau 2
+      </h2>
+      <p class="text-sm sm:text-base lg:text-lg">
+        Un niveau de type sideview/compltement 2D ou l'objectif sera
+        de naviguer a travers les platformes et encore une fois
+        retrouver les clées pour avancer.
+      </p>
+      <div class="card-actions justify-end"></div>
+    </div>
+    <figure class="order-first md:order-last md:w-2/5">
+      <img
+        class="h-full w-full object-cover"
+        src="./assets/niv2-CRxf7vhy.webp"
+        alt="niv 2"
+      />
+    </figure>
+  </div>
+
+  <!-- niv3 -->
+  <div
+    class="card md:card-side bg-base-100 shadow-2xl rounded-3xl border-2 border-solid border-primary"
+  >
+    <figure class="md:w-2/5">
+      <img
+        class="h-full w-full object-cover"
+        src="./assets/niv3-CthBqBXG.webp"
+        alt="niv 3"
+      />
+    </figure>
+    <div class="card-body p-4 sm:p-6 lg:p-8">
+      <h2 class="card-title font-bold text-2xl sm:text-3xl lg:text-4xl">
+        Niveau 3
+      </h2>
+      <p class="text-sm sm:text-base lg:text-lg">
+        Un niveau de type premiere personne ou l'objectif sera
+        d'éliminier les grands et petits ennemis dans ton chemin pour
+        avancer de pièce en pièce puis trouver la sortie final
+      </p>
+      <div class="card-actions justify-end"></div>
+    </div>
+  </div>
+</div>
+      </section>
+
+      <!-- controls -->
+      <section class="py-16 px-4 md:px-16">
+        <!-- Titre de la section -->
+        <div class="mb-8">
+          <h2 class="text-2xl md:text-4xl font-bold">Les contrôles</h2>
+          <p class="max-w-xl opacity-70 mt-2">Les différentes controls:</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Déplacement -->
+          <div
+            class="card bg-base-100 card-md shadow-2xl rounded-3xl border-2 border-solid border-primary"
+          >
+            <div class="card-body">
+              <h2 class="card-title font-bold text-2xl">
+                Déplacement
+                <div class="icon-keyboard"></div>
+              </h2>
+              <!-- touches -->
+              <div
+                class="grid grid-cols-4 gap-2 justify-items-stretch items-stretch"
+              >
+                <!-- w -->
+                <div>
+                  <kbd class="kbd kbd-lg">W</kbd>
+                </div>
+                <!-- a -->
+                <div>
+                  <kbd class="kbd kbd-lg">A</kbd>
+                </div>
+                <!-- s -->
+                <div>
+                  <kbd class="kbd kbd-lg">S</kbd>
+                </div>
+                <!-- d -->
+                <div>
+                  <kbd class="kbd kbd-lg">D</kbd>
+                </div>
+              </div>
+              <!-- shift -->
+              <p class="font-bold">+</p>
+              <div>
+                <kbd class="kbd kbd-lg">SHIFT</kbd>
+              </div>
+            </div>
+          </div>
+
+          <!-- Viser et tirer -->
+          <div
+            class="card bg-base-100 card-md shadow-2xl rounded-3xl border-2 border-solid border-primary"
+          >
+            <div class="card-body">
+              <h2 class="card-title font-bold text-2xl">
+                Tirer/Viser
+                <div class="icon-crosshair"></div>
+              </h2>
+              <!-- touches -->
+              <div
+                class="flex w-full flex-1 flex-row justify-center items-center gap-4"
+              >
+                <!-- clic -->
+                <kbd class="kbd kbd-lg">
+                  <div class="icon-mouse-left"></div>
+                </kbd>
+
+                <!-- + -->
+                <div>
+                  <p class="font-bold">+</p>
+                </div>
+                <!-- souris -->
+                <kbd class="kbd kbd-lg">
+                  <div class="icon-mouse"></div>
+                </kbd>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interagir -->
+          <div
+            class="card bg-base-100 card-md shadow-2xl rounded-3xl border-2 border-solid border-primary"
+          >
+            <div class="card-body">
+              <h2 class="card-title font-bold text-2xl">
+                Intéragir
+                <div class="icon-hand"></div>
+              </h2>
+              <!-- touches -->
+              <div
+                class="flex w-full flex-1 flex-row justify-center items-center gap-4"
+              >
+                <!-- E -->
+                <kbd class="kbd kbd-lg">E</kbd>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pause -->
+          <div
+            class="card bg-base-100 card-md shadow-2xl rounded-3xl border-2 border-solid border-primary"
+          >
+            <div class="card-body">
+              <h2 class="card-title font-bold text-2xl">
+                Pause
+                <div class="icon-pause"></div>
+              </h2>
+              <!-- touches -->
+              <div
+                class="flex w-full flex-1 flex-row justify-center items-center gap-4"
+              >
+                <!-- ESC -->
+                <kbd class="kbd kbd-lg">ESC</kbd>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- touches supplémentaires: modele 3D -->
+      <section
+        id="section-dave"
+        class="grid w-full grid-cols-2 gap-6 justify-items-stretch items-stretch p-8"
+      >
+        <div class="flex w-full flex-col justify-center items-start gap-4">
+          <h2 class="text-2xl md:text-4xl font-bold">Dave le récuperateur</h2>
+          <p id="texte-dave">
+            Dave est un récupérateur de matériaux rare a qui se promène dans
+            l’espace. Il se promène de planete a planete pour trouver des
+            ressource et les vendre pour survivre. Lors de son expédition la
+            plus récente il est tomber face a un vaisseau qui semblait être
+            envahis...
+          </p>
+        </div>
+
+        <div
+          class="bg-white/30 shadow-md opacity-100 backdrop-blur-sm rounded-3xl border-10 border-solid border-primary"
+        >
+          <model-viewer
+            id="vitrine"
+            src="./public/modeles/modele_pr2_export.glb"
+            loading="lazy"
+            camera-controls
+            class="w-full h-[60vh]"
+            alt="L'alien exploreur"
+          >
+          </model-viewer>
+        </div>
+      </section>
+    </main>
+
+    <footer
+      class=" footer sm:footer-horizontal footer-center bg-base-300 text-base-content p-4"
+    >
+      <div>
+        <p>
+          Projet étudiant réalisé par Noah-Charles Yoou. Techniques
+          d'intégration multimédia, Collège Montmorency. Non affilié aux
+          titulaires des droits.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
